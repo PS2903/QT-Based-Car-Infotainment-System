@@ -1,0 +1,42 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/CarDashboardNew_autogen.dir/AutogenUsed.txt"
+  "CMakeFiles/CarDashboardNew_autogen.dir/ParseCache.txt"
+  "CarDashboardNew_autogen"
+  "CMakeFiles/CarDashboardNew.dir/CarDashboardNew_autogen/mocs_compilation.cpp.o"
+  "CMakeFiles/CarDashboardNew.dir/CarDashboardNew_autogen/mocs_compilation.cpp.o.d"
+  "CMakeFiles/CarDashboardNew.dir/backend/Core/drivingstatemanager.cpp.o"
+  "CMakeFiles/CarDashboardNew.dir/backend/Core/drivingstatemanager.cpp.o.d"
+  "CMakeFiles/CarDashboardNew.dir/backend/Settings/audiocontroller.cpp.o"
+  "CMakeFiles/CarDashboardNew.dir/backend/Settings/audiocontroller.cpp.o.d"
+  "CMakeFiles/CarDashboardNew.dir/backend/Settings/connectivitycontroller.cpp.o"
+  "CMakeFiles/CarDashboardNew.dir/backend/Settings/connectivitycontroller.cpp.o.d"
+  "CMakeFiles/CarDashboardNew.dir/backend/Settings/displaycontroller.cpp.o"
+  "CMakeFiles/CarDashboardNew.dir/backend/Settings/displaycontroller.cpp.o.d"
+  "CMakeFiles/CarDashboardNew.dir/backend/Settings/settingscontroller.cpp.o"
+  "CMakeFiles/CarDashboardNew.dir/backend/Settings/settingscontroller.cpp.o.d"
+  "CMakeFiles/CarDashboardNew.dir/backend/Settings/vehiclesettings.cpp.o"
+  "CMakeFiles/CarDashboardNew.dir/backend/Settings/vehiclesettings.cpp.o.d"
+  "CMakeFiles/CarDashboardNew.dir/backend/Settings/wificontroller.cpp.o"
+  "CMakeFiles/CarDashboardNew.dir/backend/Settings/wificontroller.cpp.o.d"
+  "CMakeFiles/CarDashboardNew.dir/backend/appsettings.cpp.o"
+  "CMakeFiles/CarDashboardNew.dir/backend/appsettings.cpp.o.d"
+  "CMakeFiles/CarDashboardNew.dir/backend/dashboardcontroller.cpp.o"
+  "CMakeFiles/CarDashboardNew.dir/backend/dashboardcontroller.cpp.o.d"
+  "CMakeFiles/CarDashboardNew.dir/backend/musiccontroller.cpp.o"
+  "CMakeFiles/CarDashboardNew.dir/backend/musiccontroller.cpp.o.d"
+  "CMakeFiles/CarDashboardNew.dir/backend/navigationmanager.cpp.o"
+  "CMakeFiles/CarDashboardNew.dir/backend/navigationmanager.cpp.o.d"
+  "CMakeFiles/CarDashboardNew.dir/backend/vehicledata.cpp.o"
+  "CMakeFiles/CarDashboardNew.dir/backend/vehicledata.cpp.o.d"
+  "CMakeFiles/CarDashboardNew.dir/main.cpp.o"
+  "CMakeFiles/CarDashboardNew.dir/main.cpp.o.d"
+  "CarDashboardNew"
+  "CarDashboardNew.pdb"
+  "CarDashboardNew_autogen/mocs_compilation.cpp"
+  "CarDashboardNew_autogen/timestamp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/CarDashboardNew.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

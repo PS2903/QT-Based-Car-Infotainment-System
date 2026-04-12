@@ -1,0 +1,342 @@
+{
+	"BUILD_DIR" : "/home/sidds420/Projects/CarDashboardNew/buil-fresh/CarDashboardNew_autogen",
+	"CMAKE_BINARY_DIR" : "/home/sidds420/Projects/CarDashboardNew/buil-fresh",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/sidds420/Projects/CarDashboardNew/buil-fresh",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/sidds420/Projects/CarDashboardNew",
+	"CMAKE_EXECUTABLE" : "/usr/bin/cmake",
+	"CMAKE_LIST_FILES" : 
+	[
+		"/home/sidds420/Projects/CarDashboardNew/CMakeLists.txt",
+		"/usr/share/qtcreator/package-manager/auto-setup.cmake",
+		"/home/sidds420/Projects/CarDashboardNew/buil-fresh/CMakeFiles/4.2.0/CMakeSystem.cmake",
+		"/usr/share/cmake-4.2/Modules/CMakeSystemSpecificInitialize.cmake",
+		"/usr/share/cmake-4.2/Modules/Platform/Linux-Initialize.cmake",
+		"/home/sidds420/Projects/CarDashboardNew/buil-fresh/CMakeFiles/4.2.0/CMakeCXXCompiler.cmake",
+		"/usr/share/cmake-4.2/Modules/CMakeSystemSpecificInformation.cmake",
+		"/usr/share/cmake-4.2/Modules/CMakeGenericSystem.cmake",
+		"/usr/share/cmake-4.2/Modules/CMakeInitializeConfigs.cmake",
+		"/usr/share/cmake-4.2/Modules/Platform/Linux.cmake",
+		"/usr/share/cmake-4.2/Modules/Platform/UnixPaths.cmake",
+		"/usr/share/cmake-4.2/Modules/CMakeCXXInformation.cmake",
+		"/usr/share/cmake-4.2/Modules/CMakeLanguageInformation.cmake",
+		"/usr/share/cmake-4.2/Modules/Compiler/GNU-CXX.cmake",
+		"/usr/share/cmake-4.2/Modules/Compiler/GNU.cmake",
+		"/usr/share/cmake-4.2/Modules/Compiler/CMakeCommonCompilerMacros.cmake",
+		"/usr/share/cmake-4.2/Modules/Platform/Linux-GNU-CXX.cmake",
+		"/usr/share/cmake-4.2/Modules/Platform/Linux-GNU.cmake",
+		"/usr/share/cmake-4.2/Modules/CMakeCommonLanguageInclude.cmake",
+		"/usr/share/cmake-4.2/Modules/Internal/CMakeCXXLinkerInformation.cmake",
+		"/usr/share/cmake-4.2/Modules/Internal/CMakeCommonLinkerInformation.cmake",
+		"/usr/share/cmake-4.2/Modules/Linker/GNU-CXX.cmake",
+		"/usr/share/cmake-4.2/Modules/Linker/GNU.cmake",
+		"/usr/share/cmake-4.2/Modules/Platform/Linker/Linux-GNU-CXX.cmake",
+		"/usr/share/cmake-4.2/Modules/Platform/Linker/Linux-GNU.cmake",
+		"/usr/share/cmake-4.2/Modules/Platform/Linker/GNU.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5/Qt5ConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5/Qt5Config.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5/Qt5ModuleLocation.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreConfig.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreConfigExtras.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreConfigExtrasMkspecDir.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreMacros.cmake",
+		"/usr/share/cmake-4.2/Modules/CMakeParseArguments.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Quick/Qt5QuickConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Quick/Qt5QuickConfig.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5QmlModels/Qt5QmlModelsConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5QmlModels/Qt5QmlModelsConfig.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Qml/Qt5QmlConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Qml/Qt5QmlConfig.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Network/Qt5NetworkConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Network/Qt5NetworkConfig.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Network/Qt5Network_QConnmanEnginePlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Network/Qt5Network_QGenericEnginePlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Network/Qt5Network_QNetworkManagerEnginePlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Qml/Qt5Qml_QDebugMessageServiceFactory.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Qml/Qt5Qml_QLocalClientConnectionFactory.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Qml/Qt5Qml_QQmlDebugServerFactory.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Qml/Qt5Qml_QQmlDebuggerServiceFactory.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Qml/Qt5Qml_QQmlInspectorServiceFactory.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Qml/Qt5Qml_QQmlNativeDebugConnectorFactory.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Qml/Qt5Qml_QQmlNativeDebugServiceFactory.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Qml/Qt5Qml_QQmlPreviewServiceFactory.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Qml/Qt5Qml_QQmlProfilerServiceFactory.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Qml/Qt5Qml_QQuickProfilerAdapterFactory.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Qml/Qt5Qml_QTcpServerConnectionFactory.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Qml/Qt5QmlConfigExtras.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5GuiConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5GuiConfig.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QComposePlatformInputContextPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QEglFSEmulatorIntegrationPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QEglFSIntegrationPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QEglFSKmsEglDeviceIntegrationPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QEglFSKmsGbmIntegrationPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QEglFSX11IntegrationPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QEvdevKeyboardPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QEvdevMousePlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QEvdevTabletPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QEvdevTouchScreenPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QGifPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QICOPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QIbusPlatformInputContextPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QJpegPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QLibInputPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QLinuxFbIntegrationPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QMinimalEglIntegrationPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QMinimalIntegrationPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QOffscreenIntegrationPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QSvgIconPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QSvgPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QTuioTouchPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QVncIntegrationPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QXcbEglIntegrationPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QXcbGlxIntegrationPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5Gui_QXcbIntegrationPlugin.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5GuiConfigExtras.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Location/Qt5LocationConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Location/Qt5LocationConfig.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5PositioningQuick/Qt5PositioningQuickConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5PositioningQuick/Qt5PositioningQuickConfig.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Positioning/Qt5PositioningConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Positioning/Qt5PositioningConfig.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Positioning/Qt5Positioning_QGeoPositionInfoSourceFactoryGeoclue.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Positioning/Qt5Positioning_QGeoPositionInfoSourceFactoryGeoclue2.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Positioning/Qt5Positioning_QGeoPositionInfoSourceFactoryPoll.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Location/Qt5Location_GeoServiceProviderFactoryEsri.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Location/Qt5Location_QGeoServiceProviderFactoryItemsOverlay.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Location/Qt5Location_QGeoServiceProviderFactoryMapbox.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Location/Qt5Location_QGeoServiceProviderFactoryMapboxGL.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Location/Qt5Location_QGeoServiceProviderFactoryNokia.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Location/Qt5Location_QGeoServiceProviderFactoryOsm.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Positioning/Qt5PositioningConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Positioning/Qt5PositioningConfig.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5/Qt5ConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5/Qt5Config.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5/Qt5ModuleLocation.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreConfig.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Quick/Qt5QuickConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Quick/Qt5QuickConfig.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Location/Qt5LocationConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Location/Qt5LocationConfig.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Positioning/Qt5PositioningConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Positioning/Qt5PositioningConfig.cmake"
+	],
+	"CMAKE_SOURCE_DIR" : "/home/sidds420/Projects/CarDashboardNew",
+	"CROSS_CONFIG" : false,
+	"DEP_FILE" : "/home/sidds420/Projects/CarDashboardNew/buil-fresh/CarDashboardNew_autogen/deps",
+	"DEP_FILE_RULE_NAME" : "CarDashboardNew_autogen/timestamp",
+	"HEADERS" : 
+	[
+		[
+			"/home/sidds420/Projects/CarDashboardNew/backend/Core/drivingstatemanager.h",
+			"MU",
+			"J36PA7RPR3/moc_drivingstatemanager.cpp",
+			null
+		],
+		[
+			"/home/sidds420/Projects/CarDashboardNew/backend/Settings/audiocontroller.h",
+			"MU",
+			"MTDMNZNNDX/moc_audiocontroller.cpp",
+			null
+		],
+		[
+			"/home/sidds420/Projects/CarDashboardNew/backend/Settings/connectivitycontroller.h",
+			"MU",
+			"MTDMNZNNDX/moc_connectivitycontroller.cpp",
+			null
+		],
+		[
+			"/home/sidds420/Projects/CarDashboardNew/backend/Settings/displaycontroller.h",
+			"MU",
+			"MTDMNZNNDX/moc_displaycontroller.cpp",
+			null
+		],
+		[
+			"/home/sidds420/Projects/CarDashboardNew/backend/Settings/settingscontroller.h",
+			"MU",
+			"MTDMNZNNDX/moc_settingscontroller.cpp",
+			null
+		],
+		[
+			"/home/sidds420/Projects/CarDashboardNew/backend/Settings/vehiclesettings.h",
+			"MU",
+			"MTDMNZNNDX/moc_vehiclesettings.cpp",
+			null
+		],
+		[
+			"/home/sidds420/Projects/CarDashboardNew/backend/Settings/wificontroller.h",
+			"MU",
+			"MTDMNZNNDX/moc_wificontroller.cpp",
+			null
+		],
+		[
+			"/home/sidds420/Projects/CarDashboardNew/backend/appsettings.h",
+			"MU",
+			"FVSNT77ZGO/moc_appsettings.cpp",
+			null
+		],
+		[
+			"/home/sidds420/Projects/CarDashboardNew/backend/dashboardcontroller.h",
+			"MU",
+			"FVSNT77ZGO/moc_dashboardcontroller.cpp",
+			null
+		],
+		[
+			"/home/sidds420/Projects/CarDashboardNew/backend/musiccontroller.h",
+			"MU",
+			"FVSNT77ZGO/moc_musiccontroller.cpp",
+			null
+		],
+		[
+			"/home/sidds420/Projects/CarDashboardNew/backend/navigationmanager.h",
+			"MU",
+			"FVSNT77ZGO/moc_navigationmanager.cpp",
+			null
+		],
+		[
+			"/home/sidds420/Projects/CarDashboardNew/backend/vehicledata.h",
+			"MU",
+			"FVSNT77ZGO/moc_vehicledata.cpp",
+			null
+		]
+	],
+	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
+	"INCLUDE_DIR" : "/home/sidds420/Projects/CarDashboardNew/buil-fresh/CarDashboardNew_autogen/include",
+	"MOC_COMPILATION_FILE" : "/home/sidds420/Projects/CarDashboardNew/buil-fresh/CarDashboardNew_autogen/mocs_compilation.cpp",
+	"MOC_DEFINITIONS" : 
+	[
+		"QT_CORE_LIB",
+		"QT_GUI_LIB",
+		"QT_LOCATION_LIB",
+		"QT_NETWORK_LIB",
+		"QT_POSITIONINGQUICK_LIB",
+		"QT_POSITIONING_LIB",
+		"QT_QMLMODELS_LIB",
+		"QT_QML_LIB",
+		"QT_QUICK_LIB"
+	],
+	"MOC_DEPEND_FILTERS" : 
+	[
+		[
+			"Q_PLUGIN_METADATA",
+			"[\n][ \t]*Q_PLUGIN_METADATA[ \t]*\\([^\\)]*FILE[ \t]*\"([^\"]+)\""
+		]
+	],
+	"MOC_INCLUDES" : 
+	[
+		"/home/sidds420/Projects/CarDashboardNew/backend/Core",
+		"/home/sidds420/Projects/CarDashboardNew/backend/Settings",
+		"/usr/include/x86_64-linux-gnu/qt5",
+		"/usr/include/x86_64-linux-gnu/qt5/QtQuick",
+		"/usr/include/x86_64-linux-gnu/qt5/QtQmlModels",
+		"/usr/include/x86_64-linux-gnu/qt5/QtQml",
+		"/usr/include/x86_64-linux-gnu/qt5/QtNetwork",
+		"/usr/include/x86_64-linux-gnu/qt5/QtCore",
+		"/usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++",
+		"/usr/include/x86_64-linux-gnu/qt5/QtGui",
+		"/usr/include/x86_64-linux-gnu/qt5/QtLocation",
+		"/usr/include/x86_64-linux-gnu/qt5/QtPositioningQuick",
+		"/usr/include/x86_64-linux-gnu/qt5/QtPositioning",
+		"/usr/include/c++/11",
+		"/usr/include/x86_64-linux-gnu/c++/11",
+		"/usr/include/c++/11/backward",
+		"/usr/lib/gcc/x86_64-linux-gnu/11/include",
+		"/usr/local/include",
+		"/usr/include/x86_64-linux-gnu",
+		"/usr/include"
+	],
+	"MOC_MACRO_NAMES" : [ "Q_OBJECT", "Q_GADGET", "Q_NAMESPACE", "Q_NAMESPACE_EXPORT" ],
+	"MOC_OPTIONS" : [],
+	"MOC_PATH_PREFIX" : false,
+	"MOC_PREDEFS_CMD" : 
+	[
+		"/usr/bin/g++",
+		"-std=gnu++11",
+		"-w",
+		"-dM",
+		"-E",
+		"/usr/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp"
+	],
+	"MOC_PREDEFS_FILE" : "/home/sidds420/Projects/CarDashboardNew/buil-fresh/CarDashboardNew_autogen/moc_predefs.h",
+	"MOC_RELAXED_MODE" : false,
+	"MOC_SKIP" : [],
+	"MULTI_CONFIG" : false,
+	"PARALLEL" : 4,
+	"PARSE_CACHE_FILE" : "/home/sidds420/Projects/CarDashboardNew/buil-fresh/CMakeFiles/CarDashboardNew_autogen.dir/ParseCache.txt",
+	"QT_MOC_EXECUTABLE" : "/usr/lib/qt5/bin/moc",
+	"QT_UIC_EXECUTABLE" : "",
+	"QT_VERSION_MAJOR" : 5,
+	"QT_VERSION_MINOR" : 15,
+	"SETTINGS_FILE" : "/home/sidds420/Projects/CarDashboardNew/buil-fresh/CMakeFiles/CarDashboardNew_autogen.dir/AutogenUsed.txt",
+	"SOURCES" : 
+	[
+		[
+			"/home/sidds420/Projects/CarDashboardNew/backend/Core/drivingstatemanager.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/sidds420/Projects/CarDashboardNew/backend/Settings/audiocontroller.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/sidds420/Projects/CarDashboardNew/backend/Settings/connectivitycontroller.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/sidds420/Projects/CarDashboardNew/backend/Settings/displaycontroller.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/sidds420/Projects/CarDashboardNew/backend/Settings/settingscontroller.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/sidds420/Projects/CarDashboardNew/backend/Settings/vehiclesettings.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/sidds420/Projects/CarDashboardNew/backend/Settings/wificontroller.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/sidds420/Projects/CarDashboardNew/backend/appsettings.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/sidds420/Projects/CarDashboardNew/backend/dashboardcontroller.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/sidds420/Projects/CarDashboardNew/backend/musiccontroller.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/sidds420/Projects/CarDashboardNew/backend/navigationmanager.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/sidds420/Projects/CarDashboardNew/backend/vehicledata.cpp",
+			"MU",
+			null
+		],
+		[ "/home/sidds420/Projects/CarDashboardNew/main.cpp", "MU", null ]
+	],
+	"UIC_OPTIONS" : [],
+	"UIC_SEARCH_PATHS" : [],
+	"UIC_SKIP" : [],
+	"UIC_UI_FILES" : [],
+	"USE_BETTER_GRAPH" : false,
+	"VERBOSITY" : 0
+}

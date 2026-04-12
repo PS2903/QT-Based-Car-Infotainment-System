@@ -1,0 +1,5 @@
+/home/sidds420/Projects/CarDashboardNew/buil-fresh/CMakeFiles/CarDashboardNew.dir
+/home/sidds420/Projects/CarDashboardNew/buil-fresh/CMakeFiles/edit_cache.dir
+/home/sidds420/Projects/CarDashboardNew/buil-fresh/CMakeFiles/rebuild_cache.dir
+/home/sidds420/Projects/CarDashboardNew/buil-fresh/CMakeFiles/CarDashboardNew_autogen_timestamp_deps.dir
+/home/sidds420/Projects/CarDashboardNew/buil-fresh/CMakeFiles/CarDashboardNew_autogen.dir
